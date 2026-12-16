@@ -937,7 +937,7 @@ function renderEnding() {
   const section = (title, lines) => `<h3>${title}</h3>${lines.map((l) => `<p>${l}</p>`).join('')}`;
   document.getElementById('ending-roll').innerHTML = `
     <div class="ending-cup"><svg aria-hidden="true"><use href="#ico-cup"></use></svg></div>
-    <h1 class="title">Chrome<span>Circuit</span></h1>
+    <h2 class="title">Chrome<span>Circuit</span></h2>
     <p class="ending-lead">Grand Champion</p>
     <p>Every world's title is yours. ${trophies.getUnlocked().length} of ${trophies.TROPHIES.length} trophies, ${t.medals} of ${t.max.medals} medals.</p>
     ${WORLDS.map((w) => section(w.name, TRACKS.filter((d) => d.world === w.id).map((d) => d.name))).join('')}
